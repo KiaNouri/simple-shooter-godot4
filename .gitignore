@@ -1,0 +1,16 @@
+# Godot 4+
+.godot/
+.import/
+export_presets.cfg
+export.cfg
+*.import
+*.translation
+*.import
+*.tmp
+*.log
+godot.log
+# macOS / Windows junk
+.DS_Store
+Thumbs.db
+# Optional: don't upload exported builds
+/export/
